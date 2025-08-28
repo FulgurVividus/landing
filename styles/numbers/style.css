@@ -1,0 +1,32 @@
+.section__numbers {
+  margin-top: 64px;
+}
+
+.section--div__numbers__main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section--article__number {
+  width: 100%;
+  max-width: 188px;
+}
+
+.article--p__number {
+  color: var(--stats-number-color);
+  font-size: 70px;
+  font-weight: 500;
+}
+
+.article--div__line {
+  background-color: black;
+  height: 1.3px;
+}
+
+.article--p__text {
+  color: var(--stats-text-color);
+  font-size: 17px;
+  font-weight: 400;
+  text-align: right;
+}

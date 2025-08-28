@@ -1,0 +1,75 @@
+.header {
+  background-color: #54b5bf;
+  padding: 16px 0;
+}
+
+.header--div__main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header--div__left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header--p__contactCenter {
+  color: var(--header-secondary-text-color);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.header--span__number {
+  color: var(--header-main-text-color);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.header--p__techSupport {
+  color: var(--header-secondary-text-color);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.header--span__number {
+  color: var(--header-main-text-color);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.header--div__right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header--p__email {
+  color: var(--header-main-text-color);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* .header--div__links {
+} */
+
+/* .header--a__tel {
+} */
+
+/* .header--img__tel {
+} */
+
+/* .header--a__telega {
+} */
+
+/* .header--img__telega {
+} */
+
+.header--p__request {
+  color: var(--header-main-text-color);
+  font-size: 14px;
+  font-weight: 400;
+  background-color: var(--header-service-request-color);
+  padding: 15px 30px;
+}

@@ -1,0 +1,30 @@
+.section__partners {
+  padding-block: 80px;
+}
+
+.p__partners__heading {
+  color: var(--partners-main-color);
+  font-size: 44px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.div__partners__cards__container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-auto-rows: auto;
+  column-gap: 8px;
+  row-gap: 8px;
+}
+
+.div__partners__cards__item {
+  background-color: white;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.div__partners__cards__item > img {
+  user-select: none;
+}

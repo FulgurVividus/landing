@@ -1,0 +1,46 @@
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.button__close__modal {
+  cursor: pointer;
+  color: red;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: 900;
+  padding: 5px;
+  border-top-left-radius: 10px;
+  transition: all 0.1s;
+  background-color: indianred;
+  color: white;
+}
+
+.div__modal__info {
+  padding: 25px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.h1__modal__heading {
+  text-align: center;
+  font-size: 36px;
+  text-transform: uppercase;
+}
+
+.p__modal__text {
+  width: 100%;
+  font-size: 16px;
+  text-wrap: pretty;
+  font-weight: 400;
+}
